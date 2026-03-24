@@ -1,0 +1,16 @@
+# Build output
+*.hex
+*.bin
+*.elf
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
